@@ -20,7 +20,17 @@ We started at Fushimi Inari early in the morning, which I would recommend to any
   <figcaption>Kiyomizu-dera.</figcaption>
 </figure>
 
+<figure>
+  <img src="{{ site.baseurl }}/assets/img/kyoto-tower.jpg" alt="Kyoto Tower, opposite the station.">
+  <figcaption>Kyoto Tower, opposite the station.</figcaption>
+</figure>
+
 I enjoyed the trip mostly because of the people I went with. The ADBI interns work on unrelated subjects, and in Kasumigaseki we usually only overlapped at lunch. Over two days in a city none of us knew, I learned more about my colleagues than in the weeks before, and I am grateful the trip happened when it did.
+
+<figure>
+  <img src="{{ site.baseurl }}/assets/img/kyoto-platform.jpg" alt="Waiting for a local train in Kyoto.">
+  <figcaption>Waiting for a local train in Kyoto.</figcaption>
+</figure>
 
 Kyoto is a city organized around preservation. There are rules on building heights, on signage, and on what a roofline may look like. A large apparatus of law, money, and attention exists to ensure certain things are recognized as valuable and are therefore protected.
 
