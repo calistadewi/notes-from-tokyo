@@ -16,8 +16,18 @@ Lunch is the convenience store. Kasumigaseki is built for ministries rather than
 
 This half hour was one of the most useful parts of the day. Afterwards I often walked over to Hibiya Park, which is close to the office, to rest and get some fresh air.
 
+<figure>
+  <img src="{{ site.baseurl }}/assets/img/hibiya-park.jpg" alt="Hibiya Park, about ten minutes from the office.">
+  <figcaption>Hibiya Park, about ten minutes from the office.</figcaption>
+</figure>
+
 On the other days I worked from cafés. This is harder in Tokyo than it sounds, since most are small, most are full, and many have a time limit.
 
 My regular spot was the Tully's Coffee at Hibiya Park, about ten minutes' walk from the office. It is quieter and less crowded than most cafés in central Tokyo, and it looks out over the large pond in the park. I did most of the heavy reading there: the ICLS resolutions, the institutional history, and the run of BPJS regulations that eventually became an appendix.
+
+<figure>
+  <img src="{{ site.baseurl }}/assets/img/hibiya-park-bench.jpg" alt="The park where I spent most of my breaks.">
+  <figcaption>The park where I spent most of my breaks.</figcaption>
+</figure>
 
 By July I had come to love this split. Café days were for reading and thinking. Office days were for finding out whether the thinking held up when someone else heard it.

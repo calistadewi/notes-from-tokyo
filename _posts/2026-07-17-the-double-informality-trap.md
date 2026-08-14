@@ -16,6 +16,11 @@ BPJS Ketenagakerjaan's non-wage scheme asks for three things: individual self-re
 
 She is legally eligible. Unpaid family workers can enroll under the non-wage category, and BPJS Ketenagakerjaan's own website says so. But she cannot meet any of the three requirements. She has no individual income to declare, no personal earnings to pay from, and the household's business income is recorded under her husband's name. The system includes her on paper and excludes her in practice.
 
+<figure>
+  <img src="{{ site.baseurl }}/assets/img/adbi-desk.jpg" alt="The desk where most of the brief was written.">
+  <figcaption>The desk where most of the brief was written.</figcaption>
+</figure>
+
 DEV 101 and DEV 102 both train you to find the binding constraint before proposing anything. Here it is visibility, not cost or awareness. The typology I ended up with has two layers. First-layer informality covers workers outside formal employment who still have individual economic identity: self-employed workers, ojek drivers, market vendors, casual laborers, small enterprise owners. Their earnings are volatile and they have no employer-mediated protection, but the enrollment system can see them.
 
 Second-layer informality, or double informality, covers workers who are informal and also invisible: unpaid family workers, home-based piece-rate workers whose output is attributed to someone else, domestic workers in unregistered arrangements, and women doing productive care work not counted as employment.

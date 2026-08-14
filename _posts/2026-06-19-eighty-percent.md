@@ -18,6 +18,11 @@ BPJS Ketenagakerjaan covers employment: work accidents, death benefits, and old-
 
 The enrollment figures show the result. Among wage earners, 79.1% are enrolled. Among non-wage earners, 13.2%.
 
+<figure>
+  <img src="{{ site.baseurl }}/assets/img/working-at-desk.jpg" alt="Working through BPJS Ketenagakerjaan's annual reports.">
+  <figcaption>Working through BPJS Ketenagakerjaan's annual reports.</figcaption>
+</figure>
+
 I was often asked why this matters when health coverage is already near-universal. The two instruments do different things. Health insurance pays for treatment. Employment social security replaces income.
 
 Take a ride-hailing driver hit by a car. BPJS Kesehatan covers his hospital treatment. It does not replace the income his household loses over the three months he cannot ride. The same applies to a street vendor with a prolonged illness, or a household whose main earner dies.

@@ -8,6 +8,11 @@ summary: "Indonesia and the ILO define informality differently. The gap between 
 
 Reading the ICLS resolutions was not my idea. Dr. Ngawang Dendup and Dr. Raja Rajendra pointed me there in my second week, and I expected it to be background reading. I was wrong. I spent close to two weeks on what I had treated as a footnote, and it became the center of the brief.
 
+<figure>
+  <img src="{{ site.baseurl }}/assets/img/reading-icls.jpg" alt="Two weeks with the ICLS resolutions.">
+  <figcaption>Two weeks with the ICLS resolutions.</figcaption>
+</figure>
+
 The ILO framework, codified by the 15th and 17th International Conferences of Labour Statisticians, separates two concepts. The informal sector is enterprise-based: unregistered or unincorporated enterprises below a size threshold. Informal employment is job-based: work without social protection, paid leave, or a written contract, regardless of whether the enterprise is formal.
 
 The second concept captures workers the first misses. Under the 17th ICLS resolution, contributing family workers count as informally employed by default unless they have explicit social security coverage through the enterprise. A woman working in her husband's food stall without a separate wage is therefore recognized as an informal worker.

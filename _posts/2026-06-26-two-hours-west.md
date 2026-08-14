@@ -8,7 +8,17 @@ summary: "A weekend in Kyoto with the other ADBI interns, and a thought about wh
 
 In mid-June a group of us, mostly the other interns, took the Shinkansen to Kyoto for the weekend. The trip takes a little over two hours from Tokyo.
 
+<figure>
+  <img src="{{ site.baseurl }}/assets/img/shinkansen.jpg" alt="Boarding the Shinkansen to Kyoto with the other interns.">
+  <figcaption>Boarding the Shinkansen to Kyoto with the other interns.</figcaption>
+</figure>
+
 We started at Fushimi Inari early in the morning, which I would recommend to anyone, and climbed past the point where most visitors turn back. Kiyomizu-dera came next, on a slope, in June heat. Tofukuji was the surprise of the trip and my favorite thing we saw. It is much less crowded than the other temples, and its gardens are laid out with a geometric precision quite unlike the image most people carry of a Japanese temple garden. We spent an afternoon eating our way through Nishiki Market and finished at teamLab Biovortex, which I loved, even if it was a strange way to end a weekend of very old buildings.
+
+<figure>
+  <img src="{{ site.baseurl }}/assets/img/kiyomizu-dera.jpg" alt="Kiyomizu-dera.">
+  <figcaption>Kiyomizu-dera.</figcaption>
+</figure>
 
 I enjoyed the trip mostly because of the people I went with. The ADBI interns work on unrelated subjects, and in Kasumigaseki we usually only overlapped at lunch. Over two days in a city none of us knew, I learned more about my colleagues than in the weeks before, and I am grateful the trip happened when it did.
 
