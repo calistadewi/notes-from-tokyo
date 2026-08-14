@@ -6,7 +6,7 @@ location: Tokyo
 summary: "Settling into Higashi-Koenji, the commute to Kasumigaseki, and a lunch with an MPA/ID alumna from the program's first cohort."
 ---
 
-I live near Higashi-Koenji station. ADBI's offices are in the Kasumigaseki Building in Chiyoda. Both are on the Tokyo Metro Marunouchi line, so my commute involves no transfers. In a city known for the complexity of its rail network, I felt very lucky to have found an apartment on the same line as the office.
+I live near Higashi-Koenji station. ADBI's office is in the Kasumigaseki Building in Chiyoda. Both are on the Tokyo Metro Marunouchi line, so my commute involves no transfers. In a city known for the complexity of its rail network, I felt very lucky to have found an apartment on the same line as the office.
 
 The ride takes about twenty-five minutes and passes under Shinjuku, Yotsuya, and Akasaka-mitsuke. Kasumigaseki is Japan's administrative district, the equivalent of Federal Triangle in Washington. Wide streets, light traffic, and building after building of ministries and agencies.
 
@@ -41,6 +41,6 @@ On 4 June, four of us from HKS had lunch with Sagiri Kitao, a senior research ec
 I kept thinking about how close her questions are to mine, approached from the opposite direction. She studies a contributory system straining under an aging population. I was starting on a contributory system that never enrolled most of the workforce to begin with. Both are questions about who social insurance can actually carry.
 
 <figure>
-  <img src="{{ site.baseurl }}/assets/img/tokyo-lunch.jpg" alt="Lunch with colleagues from ADBI.">
-  <figcaption>Lunch with colleagues from ADBI.</figcaption>
+  <img src="{{ site.baseurl }}/assets/img/tokyo-lunch.jpg" alt="Lunch with Sagiri Kitao and other interns from HKS.">
+  <figcaption>Lunch with Sagiri Kitao and other interns from HKS.</figcaption>
 </figure>

@@ -9,8 +9,8 @@ summary: "Indonesia's current expansion of employment social security is structu
 The group I could not name in June has a name now. I call it double informality.
 
 <figure>
-  <img src="{{ site.baseurl }}/assets/img/writing-desk.jpg" alt="Writing up the typology.">
-  <figcaption>Writing up the typology.</figcaption>
+  <img src="{{ site.baseurl }}/assets/img/writing-desk.jpg" alt="Working through the research paper.">
+  <figcaption>Working through the research paper.</figcaption>
 </figure>
 
 Among working women in Indonesia, the largest single employment category is unpaid family workers, at about 24.3% of all female employment. The next largest is own-account work at 22.8%. For men the ordering is reversed, and unpaid family work accounts for 6.1%. Women make up more than 60% of all unpaid family workers in the country.
@@ -22,8 +22,8 @@ BPJS Ketenagakerjaan's non-wage scheme asks for three things: individual self-re
 She is legally eligible. Unpaid family workers can enroll under the non-wage category, and BPJS Ketenagakerjaan's own website says so. But she cannot meet any of the three requirements. She has no individual income to declare, no personal earnings to pay from, and the household's business income is recorded under her husband's name. The system includes her on paper and excludes her in practice.
 
 <figure>
-  <img src="{{ site.baseurl }}/assets/img/adbi-desk.jpg" alt="The desk where most of the brief was written.">
-  <figcaption>The desk where most of the brief was written.</figcaption>
+  <img src="{{ site.baseurl }}/assets/img/adbi-desk.jpg" alt="A day at the desk.">
+  <figcaption>A day at the desk.</figcaption>
 </figure>
 
 DEV 101 and DEV 102 both train you to find the binding constraint before proposing anything. Here it is visibility, not cost or awareness. The typology I ended up with has two layers. First-layer informality covers workers outside formal employment who still have individual economic identity: self-employed workers, ojek drivers, market vendors, casual laborers, small enterprise owners. Their earnings are volatile and they have no employer-mediated protection, but the enrollment system can see them.
@@ -38,8 +38,8 @@ Second-layer informality, or double informality, covers workers who are informal
 First-layer informality is male-dominated. Second-layer informality is overwhelmingly female. Every current expansion effort is calibrated to first-layer workers. That includes the digital payment channels, the village-level agents, and Government Regulation 50/2025, which halved the premium to Rp 8,400. These are good policies and they will work. They will also disproportionately enroll men, closing the gap for one gender while leaving it intact for the other.
 
 <figure>
-  <img src="{{ site.baseurl }}/assets/img/common-room.jpg" alt="The common room at ADBI.">
-  <figcaption>The common room at ADBI.</figcaption>
+  <img src="{{ site.baseurl }}/assets/img/common-room.jpg" alt="The pantry at ADBI.">
+  <figcaption>The pantry at ADBI.</figcaption>
 </figure>
 
 The institutional history supports this. From the Astek regulation of 1977, through Jamsostek in 1992, the SJSN law of 2004, and the 2011 BPJS law that created the non-wage category, gender does not appear as a design variable at any stage. There is no record of it being raised at all, let alone considered and set aside.

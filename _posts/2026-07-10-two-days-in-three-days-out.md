@@ -15,11 +15,11 @@ On office days there is no stand-up and no daily check-in. I arrive around ten a
   <figcaption>Shinjuku in the rain.</figcaption>
 </figure>
 
-I was left alone with the work, but I was never isolated. The department is small enough that anyone can be asked anything. Dr. Dil Rahut, Dr. Ngawang Dendup, and Dr. Raja Rajendra travel abroad often for ADBI mission work, and even so they were reachable whenever I needed them. The feedback was also more direct than I was used to. Nobody wrapped a criticism in compliments first.
+I was left alone with the work, but I was never isolated. The department is small enough that anyone can be asked anything. Dr. Dil Rahut, Dr. Ngawang Dendup, and Dr. Raja Timilsina travel abroad often for ADBI mission work, and even so they were reachable whenever I needed them. The feedback was also more direct than I was used to. Nobody wrapped a criticism in compliments first.
 
 <figure>
-  <img src="{{ site.baseurl }}/assets/img/dinner-with-interns.jpg" alt="Dinner with the other interns.">
-  <figcaption>Dinner with the other interns.</figcaption>
+  <img src="{{ site.baseurl }}/assets/img/dinner-with-interns.jpg" alt="Dinner with research associates and other interns.">
+  <figcaption>Dinner with research associates and other interns.</figcaption>
 </figure>
 
 Lunch is the convenience store. Kasumigaseki is built for ministries rather than for eating, and the restaurants that exist are expensive and full of civil servants at exactly the hour you want them. So the interns and research assistants buy onigiri at the konbini, or a bento for under 1,000 yen from the store in the next building, and eat in or just outside the building.

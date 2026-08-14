@@ -6,11 +6,11 @@ location: Tokyo
 summary: "Indonesia and the ILO define informality differently. The gap between the two definitions turned out to carry the whole argument."
 ---
 
-Reading the ICLS resolutions was not my idea. Dr. Ngawang Dendup and Dr. Raja Rajendra pointed me there in my second week, and I expected it to be background reading. I was wrong. I spent close to two weeks on what I had treated as a footnote, and it became the center of the brief.
+Reading the ICLS resolutions was not my idea. Dr. Ngawang Dendup and Dr. Raja Timilsina pointed me there in my second week, and I expected it to be background reading. I was wrong. I spent close to two weeks on what I had treated as a footnote, and it became the center of the brief.
 
 <figure>
-  <img src="{{ site.baseurl }}/assets/img/reading-icls.jpg" alt="Two weeks with the ICLS resolutions.">
-  <figcaption>Two weeks with the ICLS resolutions.</figcaption>
+  <img src="{{ site.baseurl }}/assets/img/reading-icls.jpg" alt="Reading for the brief.">
+  <figcaption>Reading for the brief.</figcaption>
 </figure>
 
 The ILO framework, codified by the 15th and 17th International Conferences of Labour Statisticians, separates two concepts. The informal sector is enterprise-based: unregistered or unincorporated enterprises below a size threshold. Informal employment is job-based: work without social protection, paid leave, or a written contract, regardless of whether the enterprise is formal.
@@ -27,15 +27,15 @@ Indonesia does it differently. BPS classifies workers by employment status in Sa
 BPS is not being careless here. The limitation sits upstream of the classification: the variables needed to apply the ILO definition, meaning social security coverage, contract status, and enterprise registration, are either missing from the Sakernas questionnaire or collected inconsistently. BPS classifies by employment status because that is what the survey reliably captures.
 
 <figure>
-  <img src="{{ site.baseurl }}/assets/img/library-lounge.jpg" alt="Where I read most of the institutional history.">
-  <figcaption>Where I read most of the institutional history.</figcaption>
+  <img src="{{ site.baseurl }}/assets/img/library-lounge.jpg" alt="Where I did most of the reading.">
+  <figcaption>Where I did most of the reading.</figcaption>
 </figure>
 
 It still has a consequence. Applying the 17th ICLS standards to Sakernas microdata, as closely as the available variables allow, puts the informal share at around 76% in the post-pandemic period. The reconstruction itself was straightforward to run in R, which API 209 and API 210 had made second nature by then. The hard part was deciding which proxy variables were defensible.
 
 <figure>
-  <img src="{{ site.baseurl }}/assets/img/desk-charts.jpg" alt="Working through the Sakernas variables.">
-  <figcaption>Working through the Sakernas variables.</figcaption>
+  <img src="{{ site.baseurl }}/assets/img/desk-charts.jpg" alt="Another day with the drafts.">
+  <figcaption>Another day with the drafts.</figcaption>
 </figure>
 
 The survey and the enrollment system make the same assumption about what a worker looks like.

@@ -24,8 +24,8 @@ BPJS Ketenagakerjaan covers employment: work accidents, death benefits, and old-
 The enrollment figures show the result. Among wage earners, 79.1% are enrolled. Among non-wage earners, 13.2%.
 
 <figure>
-  <img src="{{ site.baseurl }}/assets/img/working-at-desk.jpg" alt="Working through BPJS Ketenagakerjaan's annual reports.">
-  <figcaption>Working through BPJS Ketenagakerjaan's annual reports.</figcaption>
+  <img src="{{ site.baseurl }}/assets/img/working-at-desk.jpg" alt="Working through the research.">
+  <figcaption>Working through the research.</figcaption>
 </figure>
 
 I was often asked why this matters when health coverage is already near-universal. The two instruments do different things. Health insurance pays for treatment. Employment social security replaces income.
@@ -33,15 +33,15 @@ I was often asked why this matters when health coverage is already near-universa
 Take a ride-hailing driver hit by a car. BPJS Kesehatan covers his hospital treatment. It does not replace the income his household loses over the three months he cannot ride. The same applies to a street vendor with a prolonged illness, or a household whose main earner dies.
 
 <figure>
-  <img src="{{ site.baseurl }}/assets/img/desk-selfie.jpg" alt="A long afternoon with BPJS Ketenagakerjaan's annual reports.">
-  <figcaption>A long afternoon with BPJS Ketenagakerjaan's annual reports.</figcaption>
+  <img src="{{ site.baseurl }}/assets/img/desk-selfie.jpg" alt="A long afternoon at the desk.">
+  <figcaption>A long afternoon at the desk.</figcaption>
 </figure>
 
 Susenas data indicate how thin the margins are. I calculated these figures myself in R, which is the language API 209 and API 210 taught me to work in. In 2024, formal employees averaged around Rp 1.7 million in monthly expenditure and casual workers around Rp 1.0 million. These are households with no buffer.
 
 <figure>
-  <img src="{{ site.baseurl }}/assets/img/desk-window.jpg" alt="Working on the Susenas figures.">
-  <figcaption>Working on the Susenas figures.</figcaption>
+  <img src="{{ site.baseurl }}/assets/img/desk-window.jpg" alt="Working on the data.">
+  <figcaption>Working on the data.</figcaption>
 </figure>
 
 What follows is predictable. They sell the motorcycle, which was the productive asset. They take a child out of school. A three-month shock becomes a permanent decline in household welfare. Interrupting that sequence is exactly what employment social security is for.
