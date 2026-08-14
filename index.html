@@ -1,0 +1,22 @@
+---
+layout: default
+---
+
+<section class="intro">
+  <p>{{ site.description }}</p>
+</section>
+
+<ol class="post-list">
+  {% for post in site.posts reversed %}
+  <li>
+    <a href="{{ post.url | relative_url }}">
+      <span class="idx">{{ post.number | default: forloop.index }}</span>
+      <span class="entry">
+        <span class="entry-title">{{ post.title }}</span>
+        <span class="entry-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time>{% if post.location %} &middot; {{ post.location }}{% endif %}</span>
+        <span class="entry-excerpt">{{ post.summary | default: post.excerpt | strip_html | truncate: 180 }}</span>
+      </span>
+    </a>
+  </li>
+  {% endfor %}
+</ol>

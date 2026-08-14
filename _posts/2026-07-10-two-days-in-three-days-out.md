@@ -1,0 +1,23 @@
+---
+title: "Two Days In, Three Days Out"
+date: 2026-07-10
+number: 6
+location: Kasumigaseki, Tokyo
+summary: "Summer interns at ADBI come to the office two or three days a week. What I did with the office days, and what I did with the rest."
+---
+
+Summer interns at ADBI are expected in the office two or three days a week. The rest of the time is yours to arrange. I was surprised by how much this mattered. The two modes ended up being useful for completely different things.
+
+On office days there is no stand-up and no daily check-in. I arrive around ten and continue whatever I was working on the previous evening, which for most of the summer meant Sakernas microdata and a growing pile of BPJS regulations.
+
+I was left alone with the work, but I was never isolated. The department is small enough that anyone can be asked anything. Dr. Dil Rahut, Dr. Ngawang Dendup, and Dr. Raja Rajendra travel abroad often for ADBI mission work, and even so they were reachable whenever I needed them. The feedback was also more direct than I was used to. Nobody wrapped a criticism in compliments first.
+
+Lunch is the convenience store. Kasumigaseki is built for ministries rather than for eating, and the restaurants that exist are expensive and full of civil servants at exactly the hour you want them. So the interns and research assistants buy onigiri at the konbini, or a bento for under 1,000 yen from the store in the next building, and eat in or just outside the building.
+
+This half hour was one of the most useful parts of the day. Afterwards I often walked over to Hibiya Park, which is close to the office, to rest and get some fresh air.
+
+On the other days I worked from cafés. This is harder in Tokyo than it sounds, since most are small, most are full, and many have a time limit.
+
+My regular spot was the Tully's Coffee at Hibiya Park, about ten minutes' walk from the office. It is quieter and less crowded than most cafés in central Tokyo, and it looks out over the large pond in the park. I did most of the heavy reading there: the ICLS resolutions, the institutional history, and the run of BPJS regulations that eventually became an appendix.
+
+By July I had come to love this split. Café days were for reading and thinking. Office days were for finding out whether the thinking held up when someone else heard it.

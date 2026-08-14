@@ -1,0 +1,25 @@
+title: "Notes from Tokyo"
+subtitle: "A summer at the Asian Development Bank Institute"
+author: "Calista Dewi"
+description: "Reflections on research, policy, and daily life during a summer internship at the Asian Development Bank Institute in Tokyo."
+lang: en
+
+# IMPORTANT: this must match your repository name exactly, with a leading slash.
+# If you name the repo something other than "notes-from-tokyo", change this line
+# to match or the site will load with no styling.
+baseurl: "/notes-from-tokyo"
+
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
